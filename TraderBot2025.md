@@ -1,0 +1,1 @@
+[Crypto Trading Simulator](https://websim.ai/@cascadingstardust44169800/CriptoBOT25)
